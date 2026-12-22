@@ -10,6 +10,12 @@ A correct program and an incorrect program can both fail a verification command.
 
 In this study, a correct program initially failed because the runner supplied no proof. A second attempt at automation failed while importing a module. After resolving the setup, we kept one contract and one proof registration fixed across four cases. The only source change between the last two was a single digit.
 
+## Cite the report
+
+Ramsamooj, Jason (2026). *Rattle Research Checkpoint: Local Bootstrap Reproducibility and Fixed-Contract Repair Verification (R001–R026)*. Zenodo, version 1, published 23 December 2026. [https://doi.org/10.5281/zenodo.25546912](https://doi.org/10.5281/zenodo.25546912)
+
+Use the DOI above for this version. The [all-versions DOI](https://doi.org/10.5281/zenodo.25546911) points to the latest release on Zenodo.
+
 ## What the project observed
 
 All four programs had to return 7. The operator authorized the arithmetic variants after the reference and defect cases. Predictions preceded each arithmetic run.

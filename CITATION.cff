@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Cite the technical report and identify the archived version of this companion dataset."
+message: "Please cite the archived technical report for this research package."
 type: dataset
 title: "Rattle research checkpoint: Local bootstrap reproducibility and fixed-contract repair verification (R001–R026)"
 authors:
@@ -7,3 +7,19 @@ authors:
     given-names: Jason
     orcid: "https://orcid.org/0009-0002-1046-6501"
 version: "1.0.0"
+doi: "10.5281/zenodo.25546912"
+repository-code: "https://github.com/s13jason/rattle-verification-research-public"
+preferred-citation:
+  type: report
+  title: "Rattle Research Checkpoint: Local Bootstrap Reproducibility and Fixed-Contract Repair Verification (R001–R026)"
+  authors:
+    - family-names: Ramsamooj
+      given-names: Jason
+      orcid: "https://orcid.org/0009-0002-1046-6501"
+  publisher:
+    name: Zenodo
+  year: 2026
+  date-released: 2026-12-23
+  version: "1"
+  doi: "10.5281/zenodo.25546912"
+  url: "https://zenodo.org/records/25546912"
