@@ -1,0 +1,13 @@
+Rattle research checkpoint, version 1.0.0
+Copyright 2026 Jason Ramsamooj
+
+The author licenses the original software in check.py and compare_evidence.py under the Apache License, Version 2.0 (LICENSE).
+Original report, text and research data, including results.csv, are licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+Suggested attribution
+Jason Ramsamooj (2026). Rattle research checkpoint: Local bootstrap reproducibility and fixed-contract repair verification (R001–R026). Version 1.0.0. https://orcid.org/0009-0002-1046-6501
+
+Upstream excerpts and adapted examples
+Copyright 2026 Anthropic PBC. See upstream/LICENSE.txt and upstream/NOTICE.txt.
+The fixtures extract the registration from bounds.sh and adapt the minimal program in swapped.sh with a return requirement and four test bodies. See README.md for the exact revision and file references. No endorsement is implied.

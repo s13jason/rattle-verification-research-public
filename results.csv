@@ -1,0 +1,5 @@
+record,case,body,theorem_exit,outcome,theorem_seconds,verdict_exit,verdict_seconds,program_exit,peak_MiB
+R023,A,7,0,accepted,61.33,0,35.05,7,629.9
+R024,B,8,1,return_rejected,62.92,,,,629.5
+R025,C,8 - 2,1,return_rejected,54.16,,,,736.8
+R026,D,8 - 1,0,accepted,56.22,0,33.70,7,629.68

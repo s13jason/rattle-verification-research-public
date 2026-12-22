@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite the technical report and identify the archived version of this companion dataset."
+type: dataset
+title: "Rattle research checkpoint: Local bootstrap reproducibility and fixed-contract repair verification (R001–R026)"
+authors:
+  - family-names: Ramsamooj
+    given-names: Jason
+    orcid: "https://orcid.org/0009-0002-1046-6501"
+version: "1.0.0"

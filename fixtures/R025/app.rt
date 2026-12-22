@@ -1,0 +1,5 @@
+fn main() -> u8
+    ensures { result ≡ 7 }
+{
+    8 - 2
+}
